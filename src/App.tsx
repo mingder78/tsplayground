@@ -1,4 +1,4 @@
-import React, { useState, useRef, useEffect } from 'react';
+import { useState, useRef } from 'react';
 import { Play, RotateCcw, Copy, Download } from 'lucide-react';
 
 const TSPlayground = () => {
